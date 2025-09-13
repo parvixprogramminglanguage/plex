@@ -1,0 +1,25 @@
+touch crates/plex-cli/src/commands/.gitkeep
+touch crates/plex-cli/tests/.gitkeep
+touch crates/plex-compiler/.gitkeep
+touch crates/plex-lexer/.gitkeep
+touch crates/plex-ast/.gitkeep
+touch crates/plex-parser/.gitkeep
+touch crates/plex-semantic/.gitkeep
+touch crates/plex-codegen/.gitkeep
+touch crates/plex-runtime/.gitkeep
+touch crates/plex-std/.gitkeep
+touch crates/plex-contract/.gitkeep
+
+touch tests/integration/.gitkeep
+touch tests/fixtures/valid/.gitkeep
+touch tests/fixtures/invalid/.gitkeep
+touch tests/common/.gitkeep
+
+touch benches/.gitkeep
+touch examples/.gitkeep
+
+touch docs/book/src/.gitkeep
+touch docs/api/.gitkeep
+touch docs/tutorials/.gitkeep
+
+touch scripts/.gitkeep

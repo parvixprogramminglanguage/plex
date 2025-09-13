@@ -1,0 +1,22 @@
+[workspace]
+members = [
+    "crates/plex-cli",
+    "crates/plex-compiler",
+    "crates/plex-lexer",
+    "crates/plex-parser",
+    "crates/plex-ast",
+    "crates/plex-semantic",
+    "crates/plex-codegen",
+    "crates/plex-runtime",
+    "crates/plex-std",
+    "crates/plex-contract"
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+
+[workspace.dependencies]
+clap = { version = "4", features = ["derive"] }
+anyhow = "1"
+thiserror = "1"
