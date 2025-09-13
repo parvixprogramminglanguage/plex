@@ -1,14 +1,10 @@
-//! plex-lexer - module of the Plex language
+pub mod cursor;
+pub mod error;
+pub mod keywords;
+pub mod lexer;
+pub mod token;
 
-pub fn hello() -> &'static str {
-    "Hello from plex-lexer!"
-}
-
-#[cfg(test)]
-mod tests {
-    use super::*;
-    #[test]
-    fn test_hello() {
-        assert_eq!(hello(), "Hello from plex-lexer!");
-    }
-}
+pub use cursor::Cursor;
+pub use error::LexerError;
+pub use lexer::Lexer;
+pub use token::{Token, TokenType, TokenValue};

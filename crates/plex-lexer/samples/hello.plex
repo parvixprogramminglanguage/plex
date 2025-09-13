@@ -1,0 +1,46 @@
+// hello.plex - A simple Plex program
+actor HelloWorld {
+    message Greet {
+        name: string,
+    }
+
+    handle Greet(msg) {
+        let greeting = "Hello, " + msg.name + "!";
+        emit Log(greeting);
+    }
+
+    message Log {
+        text: string,
+    }
+
+    handle Log(msg) {
+        println(msg.text);
+    }
+}
+
+fn main() {
+    let hello = HelloWorld::new();
+    hello.send(Greet { name: "World" });
+    
+    // Basic syntax examples
+    let x = 42;
+    let y = 3.14;
+    let name = "Plex";
+    let is_awesome = true;
+    
+    if x > 0 {
+        println("Positive number");
+    } else {
+        println("Non-positive number");
+    }
+    
+    for i in 0..5 {
+        println("Iteration: {}", i);
+    }
+    
+    let result = match x {
+        0 => "zero",
+        1 => "one",
+        _ => "other",
+    };
+}
